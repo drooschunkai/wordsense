@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand-bg: #000000;
+  --color-brand-accent: #ffffff;
+  --color-brand-card: #111111;
+  --color-brand-primary: #00ff41; /* Neo-brutalist green */
+}
+
+@layer base {
+  body {
+    @apply bg-brand-bg text-brand-accent font-sans antialiased;
+    background-image: 
+      radial-gradient(circle at 2px 2px, #222 1px, transparent 0);
+    background-size: 40px 40px;
+  }
+}
